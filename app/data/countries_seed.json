@@ -1,0 +1,14 @@
+[
+  {"name":"Uzbekistan","capital":"Tashkent","region":"Asia","subregion":"Central Asia","population":36000000,"area_km2":448978,"currency":"UZS","language":"Uzbek"},
+  {"name":"South Korea","capital":"Seoul","region":"Asia","subregion":"East Asia","population":51700000,"area_km2":100210,"currency":"KRW","language":"Korean"},
+  {"name":"Japan","capital":"Tokyo","region":"Asia","subregion":"East Asia","population":124500000,"area_km2":377975,"currency":"JPY","language":"Japanese"},
+  {"name":"Germany","capital":"Berlin","region":"Europe","subregion":"Western Europe","population":83200000,"area_km2":357588,"currency":"EUR","language":"German"},
+  {"name":"France","capital":"Paris","region":"Europe","subregion":"Western Europe","population":68000000,"area_km2":551695,"currency":"EUR","language":"French"},
+  {"name":"United States","capital":"Washington, D.C.","region":"Americas","subregion":"North America","population":334900000,"area_km2":9833517,"currency":"USD","language":"English"},
+  {"name":"Canada","capital":"Ottawa","region":"Americas","subregion":"North America","population":40000000,"area_km2":9984670,"currency":"CAD","language":"English/French"},
+  {"name":"Brazil","capital":"Brasilia","region":"Americas","subregion":"South America","population":203000000,"area_km2":8515767,"currency":"BRL","language":"Portuguese"},
+  {"name":"Turkey","capital":"Ankara","region":"Asia","subregion":"Western Asia","population":85300000,"area_km2":783562,"currency":"TRY","language":"Turkish"},
+  {"name":"United Kingdom","capital":"London","region":"Europe","subregion":"Northern Europe","population":67000000,"area_km2":243610,"currency":"GBP","language":"English"},
+  {"name":"Italy","capital":"Rome","region":"Europe","subregion":"Southern Europe","population":58900000,"area_km2":301340,"currency":"EUR","language":"Italian"},
+  {"name":"Spain","capital":"Madrid","region":"Europe","subregion":"Southern Europe","population":48300000,"area_km2":505990,"currency":"EUR","language":"Spanish"}
+]
