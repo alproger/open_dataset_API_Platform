@@ -82,8 +82,8 @@ open-dataset-api-platform/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/open-dataset-api-platform.git
-cd open-dataset-api-platform
+git clone https://github.com/alproger/open_dataset_API_Platform.git
+cd open_dataset_API_Platform
 ```
 
 Create a virtual environment:
